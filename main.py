@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Darling, I told the church ladies you're single and handy. "
-    "Expect casseroles and one widow with a leaking tap. Nana xx"
+    "Darling, I told the widows at church you're single and handy. "
+    "Three taps broke this morning. Funny, that. Nana xx"
 )
 
 
